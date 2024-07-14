@@ -5,4 +5,4 @@ Triggers are events that activate abilities in the system. When a trigger occurs
 # Internal Triggers
 Here is a list of all the default available triggers, along with a brief description of each:
 
-> ### **⚠️ MINING, ATTACK, and ATTACK_MOB triggers do not work with off-hand items.**
+> **⚠️ MINING, ATTACK, and ATTACK_MOB triggers do not work with off-hand items.**
